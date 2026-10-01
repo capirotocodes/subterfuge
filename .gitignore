@@ -1,0 +1,8 @@
+node_modules
+
+# Local deploy credentials - never commit
+deploy.config.json
+
+# Build output
+dist
+dist.zip

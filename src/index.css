@@ -14,19 +14,22 @@
 /* ---------- Variables ---------- */
 :root {
   --ink: #0a0a0b;
-  --parchment: #e8e0d4;
+  --parchment: #d2d3cf;
   --crimson: #8b1a1a;
   --crimson-glow: #a52222;
-  --bone: #d4ccc0;
-  --ash: #2a2a2e;
-  --text-dim: #6b6560;
-  --text-body: #9e958a;
+  --bone: #c5c7c4;
+  --ash: #26262b;
+  --text-dim: #6a6d6f;
+  --text-body: #979a98;
   --amber: #b08a4a;
   --amber-glow: #c9a05c;
   --sepia: #8a7560;
   --sepia-glow: #a08a70;
   --verde: #3a6b4a;
   --verde-glow: #4a8a5e;
+
+  /* Cold moonlight used for the faint ambient page glows (sepulchral air) */
+  --moonlight: 122, 134, 156;
 }
 
 /* ---------- Base ---------- */
@@ -54,8 +57,8 @@ body::before {
   position: fixed;
   inset: 0;
   background:
-    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(139, 26, 26, 0.04) 0%, transparent 70%),
-    radial-gradient(ellipse 60% 80% at 80% 90%, rgba(139, 26, 26, 0.03) 0%, transparent 70%);
+    radial-gradient(ellipse 80% 60% at 20% 10%, rgba(var(--moonlight), 0.04) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 90%, rgba(var(--moonlight), 0.03) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
 }
@@ -74,7 +77,6 @@ body::after {
 .home-faustian {
   position: fixed;
   inset: 0;
-  background-image: url('/faustian.png');
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
@@ -87,7 +89,175 @@ body::after {
   position: fixed;
   inset: 0;
   background:
-    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(139, 26, 26, 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.galeria-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.galeria-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.escritores-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.escritores-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.donereads-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.donereads-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contato-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contato-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sobre-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sobre-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.corrente-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.corrente-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tracks-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tracks-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.reviews-bg {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.reviews-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(var(--moonlight), 0.06) 0%, transparent 70%),
     radial-gradient(ellipse 60% 80% at 80% 100%, rgba(10, 10, 11, 0.9) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
@@ -288,13 +458,16 @@ footer p {
 
 /* Books grid */
 .books-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 2rem;
 }
 
 /* Book card */
 .book-card {
+  flex: 0 1 290px;
+  max-width: 290px;
   position: relative;
   background: linear-gradient(160deg, rgba(42, 42, 46, 0.5) 0%, rgba(26, 26, 28, 0.8) 100%);
   border: 1px solid rgba(196, 185, 168, 0.06);
@@ -398,6 +571,14 @@ footer p {
   font-weight: 300;
   font-style: italic;
   color: var(--text-dim);
+}
+
+.book-synopsis {
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  color: var(--bone);
+  opacity: 0.65;
+  line-height: 1.65;
 }
 
 /* Quote section */
@@ -545,6 +726,14 @@ footer p {
   line-height: 1.35;
 }
 
+.writer-bio {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--bone);
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
 /* ============================================================
    DONE READS PAGE
    ============================================================ */
@@ -639,6 +828,117 @@ footer p {
 }
 
 /* ============================================================
+   REVIEWS PAGE
+   ============================================================ */
+/* Card rating (pinned to the bottom of the grid card) */
+.review-rating {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--amber-glow);
+  letter-spacing: 0.12em;
+}
+
+.review-rating-num {
+  font-family: 'Spectral', serif;
+  font-size: 0.78rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+}
+
+/* Reading modal: album meta under the title */
+.review-modal-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.review-modal-artista {
+  font-family: 'Spectral', serif;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--text-body);
+}
+
+.review-modal-label {
+  font-family: 'Spectral', serif;
+  font-size: 0.78rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-dim);
+}
+
+/* Reading modal: footer blocks (lineup, links) */
+.review-extras {
+  margin-top: 2.4rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(196, 185, 168, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.review-block-title {
+  font-family: 'Spectral', serif;
+  font-size: 0.72rem;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--crimson-glow);
+  margin: 0 0 1rem;
+}
+
+.review-lineup {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.review-lineup li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(196, 185, 168, 0.04);
+  padding-bottom: 0.55rem;
+}
+
+.review-lineup li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.lineup-nome {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--bone);
+  letter-spacing: 0.02em;
+}
+
+.lineup-papel {
+  font-family: 'Spectral', serif;
+  font-size: 0.82rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-dim);
+  text-align: right;
+}
+
+.review-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* ============================================================
    CONTOS PAGE
    ============================================================ */
 .conto-card {
@@ -721,7 +1021,7 @@ footer p {
   text-indent: 0;
 }
 
-.conto-corpo p:first-child::first-letter {
+.conto-corpo:not(.poema) p:first-child::first-letter {
   font-family: 'Cinzel Decorative', serif;
   font-size: 2.8rem;
   font-weight: 700;
@@ -742,6 +1042,218 @@ footer p {
   border-left: 1px solid rgba(139, 26, 26, 0.2);
   color: var(--bone);
   font-style: italic;
+}
+
+.conto-corpo.poema p {
+  text-indent: 0;
+  white-space: pre-line;
+  font-style: italic;
+  color: var(--bone);
+}
+
+.conto-subtitulo {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--parchment);
+  margin: 2.6rem 0 1.3rem;
+  line-height: 1.4;
+}
+
+.conto-citacao {
+  text-indent: 0;
+  margin: 0 0 1.4rem;
+  padding: 0.4rem 0 0.4rem 1.4rem;
+  border-left: 2px solid rgba(139, 26, 26, 0.35);
+  font-family: 'Spectral', serif;
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--bone);
+}
+
+/* ---------- Corrente: card grid ---------- */
+.corrente-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+.corrente-card {
+  background: linear-gradient(160deg, rgba(42, 42, 46, 0.5) 0%, rgba(26, 26, 28, 0.8) 100%);
+  border: 1px solid rgba(196, 185, 168, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.5s ease, transform 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  display: flex;
+  flex-direction: column;
+}
+
+.corrente-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s ease, transform 0.6s ease, border-color 0.5s ease;
+}
+
+.corrente-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--crimson), transparent);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 2;
+}
+
+.corrente-card:hover {
+  border-color: rgba(196, 185, 168, 0.12);
+  transform: translateY(-4px);
+}
+
+.corrente-card:hover::before {
+  opacity: 0.5;
+}
+
+.corrente-card:focus-visible {
+  outline: 1px solid rgba(196, 185, 168, 0.3);
+  outline-offset: 3px;
+}
+
+.corrente-img-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: var(--ash);
+  flex-shrink: 0;
+}
+
+.corrente-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.85;
+  transition: transform 0.7s ease, opacity 0.5s ease;
+}
+
+.corrente-card:hover .corrente-img-wrap img {
+  transform: scale(1.04);
+  opacity: 1;
+}
+
+.corrente-caption {
+  padding: 1.4rem 1.6rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.corrente-titulo {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--parchment);
+  line-height: 1.4;
+  margin-bottom: 0.9rem;
+}
+
+.corrente-data {
+  margin-top: auto;
+  padding-top: 0.9rem;
+}
+
+/* ---------- Corrente: reading modal ---------- */
+.text-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(5, 5, 6, 0.95);
+  padding: 4rem 1.2rem;
+  overflow-y: auto;
+}
+
+.text-modal.active {
+  display: block;
+}
+
+.text-modal-panel {
+  max-width: 720px;
+  margin: 0 auto;
+  background: linear-gradient(160deg, rgba(42, 42, 46, 0.55) 0%, rgba(20, 20, 22, 0.92) 100%);
+  border: 1px solid rgba(196, 185, 168, 0.08);
+  border-radius: 2px;
+  padding: 3rem 2.6rem;
+  position: relative;
+  animation: lbSlideUp 0.4s ease both;
+}
+
+.text-modal-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--crimson), transparent);
+  opacity: 0.5;
+}
+
+.text-modal-header {
+  margin-bottom: 2.2rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid rgba(196, 185, 168, 0.06);
+}
+
+.text-modal-header .conto-titulo {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.text-modal .lightbox-close {
+  position: fixed;
+  z-index: 10001;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: auto;
+  font-family: 'Spectral', serif;
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  background: none;
+  border: 1px solid rgba(196, 185, 168, 0.12);
+  border-radius: 2px;
+  padding: 0.35rem 0.75rem;
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.share-btn:hover {
+  color: var(--crimson-glow);
+  border-color: rgba(139, 26, 26, 0.4);
+}
+
+.share-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+@media (max-width: 600px) {
+  .text-modal { padding: 3.5rem 0.8rem; }
+  .text-modal-panel { padding: 2rem 1.4rem; }
 }
 
 .cta-section {
@@ -1345,6 +1857,157 @@ footer p {
 
 .skoob-link:hover .arrow-icon {
   transform: translateX(3px);
+}
+
+/* ============================================================
+   BANDA (LACONIST)
+   ============================================================ */
+.banda-section {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(196, 185, 168, 0.05);
+  text-align: center;
+  animation: fadeIn 1s ease both;
+  animation-delay: 0.75s;
+}
+
+.banda-kicker {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-style: italic;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 1.4rem;
+}
+
+.banda-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  padding: 2.4rem 1.5rem 2rem;
+  text-decoration: none;
+  border: 1px solid rgba(139, 26, 26, 0.16);
+  border-radius: 2px;
+  background:
+    radial-gradient(ellipse at 50% -20%, rgba(139, 26, 26, 0.12) 0%, transparent 65%),
+    linear-gradient(160deg, rgba(42, 42, 46, 0.45) 0%, rgba(10, 10, 11, 0.85) 100%);
+  transition: border-color 0.6s ease, box-shadow 0.6s ease, transform 0.6s ease;
+}
+
+.banda-link:hover,
+.banda-link:focus-visible {
+  border-color: rgba(139, 26, 26, 0.55);
+  box-shadow: 0 0 40px -12px rgba(139, 26, 26, 0.55) inset;
+  transform: translateY(-2px);
+}
+
+/* light sweeping across the plaque on hover */
+.banda-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 42%,
+    rgba(210, 211, 207, 0.07) 50%,
+    transparent 58%
+  );
+  transform: translateX(-115%);
+  transition: transform 0.9s ease;
+}
+
+.banda-link:hover .banda-sheen,
+.banda-link:focus-visible .banda-sheen {
+  transform: translateX(115%);
+}
+
+.banda-logo-wrap {
+  display: block;
+  position: relative;
+}
+
+.banda-logo {
+  display: block;
+  width: 100%;
+  max-width: 210px;
+  height: auto;
+  margin: 0 auto;
+  filter: grayscale(1) brightness(0.7) contrast(1.05);
+  opacity: 0.7;
+  transition: filter 0.6s ease, opacity 0.6s ease, transform 0.6s ease;
+}
+
+.banda-link:hover .banda-logo,
+.banda-link:focus-visible .banda-logo {
+  filter: grayscale(0) brightness(1) contrast(1)
+    drop-shadow(0 0 18px rgba(139, 26, 26, 0.5));
+  opacity: 1;
+  transform: scale(1.035);
+}
+
+.banda-divider {
+  display: block;
+  width: 34px;
+  height: 1px;
+  margin: 1.6rem auto 1.1rem;
+  background: rgba(139, 26, 26, 0.35);
+  transition: width 0.6s ease, background 0.6s ease;
+}
+
+.banda-link:hover .banda-divider,
+.banda-link:focus-visible .banda-divider {
+  width: 90px;
+  background: var(--crimson-glow);
+}
+
+.banda-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  transition: color 0.5s ease, letter-spacing 0.5s ease;
+}
+
+.banda-link:hover .banda-cta,
+.banda-link:focus-visible .banda-cta {
+  color: var(--parchment);
+  letter-spacing: 0.3em;
+}
+
+.banda-cta .arrow-icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  transition: transform 0.5s ease;
+}
+
+.banda-link:hover .arrow-icon,
+.banda-link:focus-visible .arrow-icon {
+  transform: translate(3px, -3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banda-section,
+  .banda-sheen,
+  .banda-logo,
+  .banda-divider,
+  .banda-cta,
+  .banda-link,
+  .banda-cta .arrow-icon {
+    animation: none;
+    transition: none;
+  }
+
+  .banda-sheen {
+    display: none;
+  }
 }
 
 /* ============================================================

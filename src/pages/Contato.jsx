@@ -1,15 +1,18 @@
-import { useState } from 'react'
+import { useForm, ValidationError } from '@formspree/react'
 
 export default function Contato() {
-  const [submitted, setSubmitted] = useState(false)
-
-  function handleSubmit(e) {
-    e.preventDefault()
-    setSubmitted(true)
-  }
+  const [state, handleSubmit] = useForm('mnjyqkgv')
 
   return (
     <main style={{ maxWidth: '720px' }}>
+      <div
+        className="contato-bg"
+        aria-hidden="true"
+        style={{
+          backgroundImage: `url(${import.meta.env.BASE_URL}contato.jpg)`,
+        }}
+      />
+      <div className="contato-gradient" aria-hidden="true" />
       <section className="hero-section">
         <h2>Contato</h2>
         <div className="divider" />
@@ -17,7 +20,7 @@ export default function Contato() {
       </section>
 
       <div className="contato-card">
-        {submitted ? (
+        {state.succeeded ? (
           <p style={{ fontFamily: "'Spectral', serif", color: 'var(--text-body)', lineHeight: 1.8, textAlign: 'center', padding: '1rem 0' }}>
             Mensagem recebida. Obrigado por escrever.
           </p>
@@ -25,9 +28,11 @@ export default function Contato() {
           <form className="form-contato" onSubmit={handleSubmit}>
             <label htmlFor="nome">Nome</label>
             <input id="nome" type="text" name="nome" required placeholder="O teu nome" />
+            <ValidationError field="nome" errors={state.errors} />
 
             <label htmlFor="email">Email</label>
             <input id="email" type="email" name="email" required placeholder="o.teu@email.com" />
+            <ValidationError field="email" errors={state.errors} />
 
             <label htmlFor="assunto">Assunto</label>
             <select id="assunto" name="assunto">
@@ -39,8 +44,11 @@ export default function Contato() {
 
             <label htmlFor="mensagem">Mensagem</label>
             <textarea id="mensagem" name="mensagem" required rows="5" placeholder="Escreve aqui..." />
+            <ValidationError field="mensagem" errors={state.errors} />
 
-            <button type="submit" className="btn-submit">Enviar</button>
+            <button type="submit" className="btn-submit" disabled={state.submitting}>
+              {state.submitting ? 'A enviar…' : 'Enviar'}
+            </button>
           </form>
         )}
       </div>

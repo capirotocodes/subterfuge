@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 
-const LASTFM_API_KEY = '01993057ac6c192d53527f9a6729b45c'
+const LASTFM_API_KEY = import.meta.env.VITE_LASTFM_API_KEY
 const LASTFM_USER    = 'hellborn333'
 const TRACK_LIMIT    = 12
 
@@ -88,6 +88,14 @@ export default function Tracks() {
 
   return (
     <main>
+      <div
+        className="tracks-bg"
+        aria-hidden="true"
+        style={{
+          backgroundImage: `url(${import.meta.env.BASE_URL}faceless.jpg)`,
+        }}
+      />
+      <div className="tracks-gradient" aria-hidden="true" />
       <section className="hero-section">
         <h2>O Som do Subterfúgio</h2>
         <div className="divider" />
