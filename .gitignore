@@ -3,6 +3,9 @@ node_modules
 # Local deploy credentials - never commit
 deploy.config.json
 
+# Local env vars (Last.fm API key) - never commit
+.env.local
+
 # Build output
 dist
 dist.zip

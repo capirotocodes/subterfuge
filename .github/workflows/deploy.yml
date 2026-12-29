@@ -6,8 +6,9 @@
 # ("Deploy to HostGator" -> "Run workflow").
 #
 # Required repository secrets (Settings -> Secrets and variables -> Actions):
-#   FTP_USERNAME  - the "user" value from deploy.config.json
-#   FTP_PASSWORD  - the FTP password
+#   FTP_USERNAME         - the "user" value from deploy.config.json
+#   FTP_PASSWORD         - the FTP password
+#   VITE_LASTFM_API_KEY  - Last.fm API key for the Tracks page (same value as .env.local)
 
 name: Deploy to HostGator
 
@@ -47,7 +48,14 @@ jobs:
         run: npm ci
 
       - name: Build
-        run: npm run build
+        env:
+          VITE_LASTFM_API_KEY: ${{ secrets.VITE_LASTFM_API_KEY }}
+        run: |
+          if [ -z "$VITE_LASTFM_API_KEY" ]; then
+            echo "::error::VITE_LASTFM_API_KEY secret must be set, or the Tracks page breaks."
+            exit 1
+          fi
+          npm run build
 
       - name: Install lftp
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
