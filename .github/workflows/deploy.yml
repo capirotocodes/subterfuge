@@ -36,10 +36,10 @@ jobs:
 
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -70,11 +70,14 @@ jobs:
             exit 1
           fi
           # Plain FTP, matching deploy.config.json (protocol: ftp).
+          # Excluded paths are neither uploaded nor deleted on the server:
+          #   .well-known/  - used by HostGator AutoSSL to renew the HTTPS certificate
+          #   .ftpquota     - cPanel's FTP quota bookkeeping file
           lftp --env-password -u "$FTP_USER" "ftp://$FTP_HOST" <<EOF
           set ftp:ssl-allow no
           set ftp:passive-mode on
           set net:timeout 30
           set net:max-retries 3
-          mirror --reverse --delete --verbose --parallel=4 dist/ $REMOTE_PATH
+          mirror --reverse --delete --verbose --parallel=4 --exclude-glob .well-known/ --exclude-glob .ftpquota dist/ $REMOTE_PATH
           bye
           EOF
