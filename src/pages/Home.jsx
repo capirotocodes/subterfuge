@@ -2,17 +2,10 @@ import { useScrollReveal } from "../hooks/useScrollReveal";
 
 const currentBooks = [
   {
-    img: "dark_archive.png",
-    alt: "Capa - Dark Archives",
-    title: "Dark Archives",
-    author: "Megan Rosenbloom",
-    badge: "reading",
-  },
-  {
-    img: "sovietmen.png",
-    alt: "Capa - O Fim do Homem Soviético",
-    title: "O Fim do Homem Soviético",
-    author: "Svetlana Aleksiévitch",
+    img: "humilhados.png",
+    alt: "Capa - Humilhados e Ofendidos",
+    title: "Humilhados e Ofendidos",
+    author: "Fiódor Dostoiévski",
     badge: "reading",
   },
 ];

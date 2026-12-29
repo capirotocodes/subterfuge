@@ -751,6 +751,44 @@ footer p {
   margin-bottom: 3rem;
 }
 
+.year-archive {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.6rem 1.2rem;
+  margin-top: 4rem;
+  font-family: 'Spectral', serif;
+}
+
+.year-archive-label {
+  font-size: 0.72rem;
+  font-style: italic;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.year-archive-link {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  color: var(--parchment);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+a.year-archive-link:hover,
+a.year-archive-link:focus-visible {
+  color: var(--verde-glow);
+  border-bottom-color: var(--verde-glow);
+}
+
+.year-archive-link[aria-current="page"] {
+  color: var(--verde-glow);
+}
+
 .book-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));

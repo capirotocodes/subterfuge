@@ -78,6 +78,13 @@ const writers = [
     nation: "Brasil",
     bio: "Médico e diplomata mineiro que revolucionou a língua portuguesa com uma prosa densa, musical e repleta de neologismos. Em Grande Sertão: Veredas, transforma o sertão em palco de questões universais sobre o bem, o mal e o destino.",
   },
+  {
+    img: "Sarabago.png",
+    alt: "José Saramago",
+    name: "José Saramago",
+    nation: "Portugal",
+    bio: "Romancista português laureado com o Nobel de Literatura em 1998, conhecido pela prosa de pontuação própria, sem travessões nem pausas convencionais. Em Ensaio sobre a Cegueira e Memórias do Convento, usa a parábola e a ironia para desmontar o poder, a fé e a fragilidade das instituições humanas.",
+  },
 ];
 
 export default function Escritores() {

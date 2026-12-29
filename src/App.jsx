@@ -18,6 +18,7 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="escritores" element={<Escritores />} />
           <Route path="leituras" element={<DoneReads />} />
+          <Route path="leituras/:year" element={<DoneReads />} />
           <Route path="corrente" element={<CorrenteAtlantica />} />
           <Route path="contato" element={<Contato />} />
           <Route path="sobre" element={<Sobre />} />
